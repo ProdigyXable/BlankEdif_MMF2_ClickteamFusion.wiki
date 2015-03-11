@@ -1,9 +1,9 @@
 # Auto Installation
 
 To have the extension auto-install to MMF2 and/or Clickteam Fusion, define two _**system variables**_
-* MMF2_Path: Uses the directory to the installation of MMF2 such as,
+* MMF2_Path: Uses the directory of the head MMF2 installation path, such as
      * C:\Program Files (x86)\Multimedia Fusion Developer 2
-* ClickteamFusion_Path: Uses the directory to the installation of Clickteam Fusion such as,
+* ClickteamFusion_Path: Uses the directory of the head ClickteamFusion installation path, such as
      * C:\Program Files (x86)\Clickteam Fusion Developer 2.5
 
 ![System Variables](https://dl.dropbox.com/u/25332369/ShareX/2014-05/May-07-2014%20-%2025.png)
