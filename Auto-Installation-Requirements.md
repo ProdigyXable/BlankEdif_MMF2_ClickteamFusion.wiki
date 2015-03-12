@@ -10,4 +10,7 @@ To have the extension auto-install to MMF2 and/or Clickteam Fusion, define two _
 
 If done properly, when you compile the project as a whole, excluding the debug options, the extension will install themselves to MMF2 and/or Clickteam Fusion.
 
-If any error appears after building the project, you may need to adjust the values in the system variables. Be sure the path in these variables _**do not end in a '\'**_ or the .mfx files will not auto install
+If any error appears after building the project, you may need to adjust the values in the system variables. Be sure the path in these variables _**do not end in a '\'**_ or the .mfx files will not auto install.
+
+### ---Note---
+The SYSTEM must have write access to the specified folders. You may need to take ownership of the folder or disabled the UAC if the copy fails.
