@@ -13,4 +13,4 @@ If done properly, when you compile the project as a whole, excluding the debug o
 If any error appears after building the project, you may need to adjust the values in the system variables. Be sure the path in these variables _**do not end in a '\'**_ or the .mfx files will not auto install.
 
 ### ---Note---
-The SYSTEM must have write access to the specified folders. You may need to take ownership of the folder or disabled the UAC if the copy fails.
+The SYSTEM must have write access to the specified folders. You may need to take ownership of the folder or disable the UAC if the AutoInstall.bat continously fails.
